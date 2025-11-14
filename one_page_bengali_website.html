@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>সুন্দর ওয়েবসাইট — নমুনা</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* dark navy */
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#3b82f6;
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      font-family: 'Noto Sans Bengali', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,#071427 0%, #0b1220 100%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:24px;
+    }
+    .container{max-width:1100px;margin:0 auto}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav{display:flex;gap:14px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px}
+    nav a:hover{color:var(--accent);background:var(--glass)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;margin-top:28px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:var(--radius);box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    h1{font-size:34px;margin:0 0 8px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;background:linear-gradient(90deg,var(--accent),#7c3aed);color:white;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:600}
+
+    /* Features */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+    .feature{padding:14px;background:rgba(255,255,255,0.02);border-radius:12px}
+    .feature h3{margin:0 0 6px}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* Contact */
+    form{display:flex;flex-direction:column;gap:12px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:12px;border-radius:10px;color:inherit}
+    input:focus,textarea:focus{outline:2px solid rgba(59,130,246,0.12);border-color:rgba(59,130,246,0.6)}
+    .small{font-size:13px;color:var(--muted)}
+    .row{display:flex;gap:12px}
+    .row .col{flex:1}
+    button{background:var(--accent);border:none;padding:12px;border-radius:10px;color:white;font-weight:600;cursor:pointer}
+    button[disabled]{opacity:0.6;cursor:default}
+
+    footer{margin-top:36px;padding:18px 0;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .features{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:560px){
+      nav{display:none}
+      .features{grid-template-columns:1fr}
+      body{padding:16px}
+      h1{font-size:26px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">ও</div>
+        <div>
+          <div style="font-weight:700">ওয়েবসাইট নাম</div>
+          <div class="small">সৃজনশীল ডিজাইন · দ্রুত লোড</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">হোম</a>
+        <a href="#about">আমাদের সম্পর্কে</a>
+        <a href="#services">সেবা</a>
+        <a href="#contact">যোগাযোগ</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="card">
+          <h1>আপনার ব্যবসার জন্য দ্রুত, সুন্দর ওয়েবসাইট</h1>
+          <p class="lead">আমি আপনার জন্য একটি রেসপন্সিভ, মোবাইল-প্রথম ওয়েবসাইট তৈরি করে দিতে পারি — যে কোনো স্ক্রিনে সুন্দর দেখাবে এবং সহজে কাস্টমাইজ করা যাবে।</p>
+          <a class="cta" href="#contact">ফ্রি কন্সাল্টেশন</a>
+
+          <div class="features">
+            <div class="feature">
+              <h3>রেসপন্সিভ</h3>
+              <div class="muted">মোবাইল ও ডেস্কটপ— দুটোতেই অপ্টিমাইজেড।</div>
+            </div>
+            <div class="feature">
+              <h3>সহজ কাস্টমাইজ</h3>
+              <div class="muted">কালার, টেক্সট, ছবি দ্রুত পরিবর্তন করুন।</div>
+            </div>
+            <div class="feature">
+              <h3>দ্রুত লোড</h3>
+              <div class="muted">কম সাইজ, কম রিকোয়েস্ট — দ্রুত প্রকাশ।</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3 style="margin-top:0">প্যাকেজ শুরু —</h3>
+          <div class="muted">পার্সোনাল</div>
+          <div style="font-size:20px;font-weight:700;margin:8px 0">বেসিক</div>
+          <ul class="small" style="margin:0 0 12px;padding-left:18px">
+            <li>এক পাতা ডিজাইন</li>
+            <li>কন্ট্যাক্ট ফর্ম</li>
+            <li>সামাজিক লিংক</li>
+          </ul>
+          <div class="small">আরও কাস্টম ফিচার চাইলে যোগাযোগ করুন।</div>
+        </aside>
+      </section>
+
+      <section id="about" style="margin-top:24px">
+        <div class="card">
+          <h2 style="margin-top:0">আমাদের সম্পর্কে</h2>
+          <p class="muted">আমি একজন ফ্রিল্যান্স ওয়েব ডেভেলপার। HTML, CSS, JavaScript দিয়ে দ্রুত সুন্দর ও কার্যকর ওয়েব পেজ তৈরি করি। চাইলে React/Next.js বা WordPress-ভিত্তিক সাইটও বানানো যায়।</p>
+        </div>
+      </section>
+
+      <section id="services" style="margin-top:18px">
+        <div class="card">
+          <h2 style="margin-top:0">সেবা</h2>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px">
+            <div class="feature"><h3>ল্যান্ডিং পেজ</h3><div class="muted">কনভার্সন-ফোকাসড ল্যান্ডিং পেজ।</div></div>
+            <div class="feature"><h3>বিল্ড ও ডেপ্লয়</h3><div class="muted">GitHub Pages, Netlify, Vercel সাপোর্ট।</div></div>
+            <div class="feature"><h3>কাস্টম ফিচার</h3><div class="muted">ই-কমার্স, ব্লগ, পে-গেটওয়ে ইন্টিগ্রেশন।</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:18px">
+        <div class="card">
+          <h2 style="margin-top:0">যোগাযোগ করুন</h2>
+          <form id="contactForm" onsubmit="return handleSubmit(event)">
+            <div class="row">
+              <div class="col">
+                <input id="name" placeholder="আপনার নাম" required />
+              </div>
+              <div class="col">
+                <input id="email" type="email" placeholder="ইমেল ঠিকানা" required />
+              </div>
+            </div>
+            <textarea id="message" rows="5" placeholder="আপনার বার্তা" required></textarea>
+            <div class="small">আপনি চাইলে নিচে একটি সহজ নমুনা ফাইলটি আপলোড করার কথা লিখে পাঠাতে পারেন।</div>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <button type="submit">বার্তা পাঠান</button>
+              <button type="button" onclick="fillDemo()" style="background:transparent;border:1px solid rgba(255,255,255,0.06)">ডেমো পূরণ</button>
+            </div>
+            <div id="status" class="small" style="margin-top:8px;color:var(--muted)"></div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © " + new Date().getFullYear() + " — আপনার কোম্পানি নাম। সমস্ত অধিকার সংরক্ষিত।
+    </footer>
+  </div>
+
+  <script>
+    // ছোট ক্লায়েন্ট-সাইড JS — ফর্ম যাচাইকরণ ও সিমুলেটেড সাবমিট
+    function fillDemo(){
+      document.getElementById('name').value = 'নমুনা নাম';
+      document.getElementById('email').value = 'example@example.com';
+      document.getElementById('message').value = 'হ্যালো, আমি একটি ওয়েবসাইট বানাতে চাই। দয়া করে যোগাযোগ করুন।';
+    }
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const status = document.getElementById('status');
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if(!name || !email || !message){ status.textContent = 'অনুগ্রহ করে সব ফিল্ড পূরণ করুন।'; return false }
+      status.style.color = 'var(--muted)';
+      status.textContent = 'পাঠানো হচ্ছে...';
+
+      // এখানে প্রকৃত সার্ভারে পাঠাতে চাইলে fetch() ব্যবহার করুন।
+      // উদাহরণ— fetch('/api/contact', { method:'POST', body: JSON.stringify({name,email,message}) }) ...
+
+      setTimeout(()=>{
+        status.style.color = 'lightgreen';
+        status.textContent = 'ধন্যবাদ! আপনার বার্তা সফলভাবে পাঠানো হয়েছে (সিমুলেটেড)।';
+        document.getElementById('contactForm').reset();
+      },900);
+      return false;
+    }
+  </script>
+</body>
+</html>
